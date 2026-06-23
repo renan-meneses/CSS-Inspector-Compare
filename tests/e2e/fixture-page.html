@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS Inspector Test Fixture</title>
+  <style>
+    .card { width: 320px; padding: 16px; border-radius: 8px; background: #fff; box-shadow: 0 2px 4px rgba(0,0,0,0.1); }
+    .card-title { font-size: 18px; font-weight: 700; color: #1a1a2e; }
+    .card-body { font-size: 14px; color: #6b7280; line-height: 1.5; }
+    .button { display: inline-flex; padding: 8px 16px; border-radius: 4px; background: #4A90D9; color: #fff; font-size: 14px; cursor: pointer; }
+    .container { display: flex; gap: 16px; padding: 24px; max-width: 1200px; margin: 0 auto; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="card" data-testid="card-1">
+      <div class="card-title">Card Title 1</div>
+      <div class="card-body">This is the body of card 1.</div>
+      <button class="button">Read More</button>
+    </div>
+    <div class="card" data-testid="card-2">
+      <div class="card-title">Card Title 2</div>
+      <div class="card-body">This is the body of card 2.</div>
+      <button class="button">Read More</button>
+    </div>
+  </div>
+</body>
+</html>
